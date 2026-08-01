@@ -1,15 +1,19 @@
 # listnya (soon perbaiki tampilan)
 
+LPE = Local Privilege Escalation.
+
 | Date | Link | Description | Vector | Impact |
 | --- | --- | --- | --- | --- |
 | 00.2021 | [CVE-2021-4034-PoC](https://github.com/ibnusaja/CVE-2021-4034-PoC) | CVE-2021-4034 PoC | Local | LPE |
 | 05.2026 | [prefetch-side-channel](https://github.com/ibnusaja/dirtyfrag) | dirtyfrag | Local | LPE |
 | 04.2026 | [CVE-2026-31431](https://github.com/ibnusaja/copy-fail-CVE-2026-31431) | Copy-fail | Local | LPE |
+| 04.2026 | [CVE-2026-43499](https://github.com/ibnusaja/CVE-2026-43499-popsicle) | GhostLock | Local | LPE |
 
 history meeeee
 | Date | Link | Description |
 | --- | --- | --- |
 | 00.2021 | [CVE-2021-4034-PoC](https://github.com/ibnusaja/CVE-2021-4034-PoC) | berhasil di ubuntu 16.xx (4.4.0-171-generic) |
+| 04.2026 | [CVE-2026-43499](https://github.com/ibnusaja/CVE-2026-43499-popsicle) | Berhasil di popsicle xiaomi 17 proMax (Qualcom), dan di [FB](https://www.facebook.com/datfooldive/posts/pfbid022MgGAoFcwA71kiao6DdArcFwRUA7M2rak5jNYum9NaPZ6BkpSBrVJR8GrZCZe84Nl) POCO M6 Pro (Mediatek) |
 
 # ini punya orang 
 
